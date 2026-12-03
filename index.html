@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EWAS 1.3 · LIVE-Ipad</title><style>
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EWAS 1.3.4 · LIVE-Ipad</title><style>
 :root{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:#17243a;background:#f3f6fa}*{box-sizing:border-box}body{max-width:1120px;margin:0 auto;padding:22px}h1{margin:0 0 5px;font-size:1.9rem}h2{font-size:1.12rem;margin:0 0 12px}.muted{color:#627187;font-size:.91rem;line-height:1.5}.layout{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}.panel{background:white;border:1px solid #dfe5ed;border-radius:14px;padding:19px;box-shadow:0 3px 12px #17203308}.full{grid-column:1/-1}label{display:block;font-weight:650;margin:9px 0 6px}textarea,input{font:inherit;border:1px solid #c8d3e0;border-radius:8px;padding:11px;width:100%;background:white;color:#17243a}textarea{resize:vertical;min-height:145px}#route{height:90px;min-height:90px}input[type=checkbox]{width:auto;accent-color:#174a80}button{font:inherit;cursor:pointer;background:#194e83;border:0;border-radius:8px;padding:10px 13px;color:white;font-weight:650;margin:8px 7px 0 0}button.secondary{background:#e8eef5;color:#233d59}button.danger{background:#fbe9e9;color:#8d2d2d}button.small{padding:7px 10px;margin:0}#copy{margin:0 0 12px 0}.output{font-size:10px;line-height:1.25;padding:5px 7px;min-height:24px;background:#f7f9fc;border:1px solid #e0e7f0;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere}.accordion{border:1px solid #dfe5ed;border-radius:9px;margin:9px 0;overflow:hidden}.accordion summary{cursor:pointer;font-weight:700;background:#f7f9fc}.accordion-body{padding:13px}.combo-row{grid-template-columns:minmax(90px,115px) minmax(0,1fr) minmax(0,1fr) auto}.waypoint-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.rule-name-wrap{margin:2px 0 10px}.rule-name-wrap label{font-size:.82rem}.rule-name-wrap input{padding:7px 9px}.subrule-name label{white-space:nowrap;margin:0;font-size:.8rem}.subrule-name input{flex:1;min-width:0;padding:6px 8px}.accordion-body>.rule-name-wrap{max-width:460px}.rule-row{display:grid;grid-template-columns:minmax(95px,125px) minmax(180px,1fr) auto;gap:8px;align-items:center;margin:4px 0;padding:6px 8px;background:#f7f9fc;border-radius:7px}.rule-row label{margin:0 0 3px}.rule-editor{max-height:260px;overflow-y:auto;border:1px solid #dfe5ed;border-radius:9px;padding:5px 8px;background:#fff}.rule-row .delete{align-self:end}.switch{display:flex;gap:9px;align-items:center;font-weight:600}.switch input{margin:0}.status:not(:empty){margin-top:10px}.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}@media(max-width:720px){body{padding:12px}.layout{grid-template-columns:1fr}.full{grid-column:auto}.rule-row,.combo-row,.waypoint-row{grid-template-columns:1fr}.rule-row .delete{justify-self:start}}
 .rule-row.combo-row>div input,.rule-row.waypoint-row>div input{width:100%;min-width:0}
 .rule-name-wrap{display:none}
@@ -986,6 +986,21 @@ body.ewas-phone #phoneBriefingPanel .fuel-choice>button{flex:0 0 auto;width:auto
 body.ewas-phone #phoneAssPanel .fp-pad-status{align-self:end;justify-self:center;font-size:24px;font-weight:800;line-height:1.35;background:transparent!important;color:#24734f}body.ewas-phone #phoneAssPanel .fp-pad-status[data-rating="red"]{color:#b42332}
 
 body.ewas-phone #phoneAssPanel .fp-pad-total{display:grid;grid-template-columns:60px minmax(0,1fr) 48px;align-items:center;gap:4px}body.ewas-phone #phoneAssPanel .fp-pad-total input{width:100%;min-width:0;text-align:center;box-sizing:border-box}body.ewas-phone #phoneAssPanel .fp-pad-total .fp-pad-status{align-self:center}
+/* Mobile company and ERA review */
+body.ewas-phone #phoneCompanyPanel{display:flex;flex-direction:column;gap:7px;padding:0;border:0;box-shadow:none;background:transparent}
+body.ewas-phone #phoneCompanyPanel>.brief-chapter{border:2px solid #244d75;border-radius:9px;background:white;overflow:hidden;margin:0}
+body.ewas-phone #phoneCompanyPanel>.brief-chapter>summary{color:#111;background:white}
+body.ewas-phone #phoneCompanyPanel>.brief-chapter.is-complete{border-color:#26734d}
+body.ewas-phone #phoneCompanyPanel .brief-chapter-body{display:grid;gap:9px}
+.company-choice{display:flex;gap:6px;align-items:center}.company-choice>span{flex:1;font-size:13px;font-weight:650}.company-choice button{flex:1 1 auto;min-width:0}.company-choice button,.era-phase-button{background:#fff;color:#244d75;border:1px solid #b7c8d8;border-radius:8px;min-height:40px;padding:6px 5px;margin:0;font-size:12px;line-height:1.2}
+.company-choice button[aria-pressed=true][data-company-value=none],.company-choice button[aria-pressed=true][data-company-value=yes]{background:#26734d;border-color:#26734d;color:white}.company-choice button[aria-pressed=true][data-company-value=marked]{background:#ffe36b;border-color:#c5a333;color:#493900}
+.company-mel-heading{display:flex;justify-content:space-between;align-items:center}.company-mel-heading button{flex:0 0 auto;padding:6px 14px}.company-release{display:flex;align-items:center;gap:12px;margin:0;font-size:13px}.company-release input{width:110px;min-height:40px;text-align:center;font-size:16px}.company-mel-text{min-height:112px;resize:vertical;font-size:16px}
+body.ewas-phone #preflightRestore{grid-column:1/-1;justify-self:start}body.ewas-phone #preflightClearTags,body.ewas-phone #preflightDelete,body.ewas-phone #preflightSelectedCount{display:none!important}
+body.ewas-phone #eraPhaseToolbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:4px 0 8px}.era-phase-cell{display:grid;gap:4px;min-width:0}.era-phase-button{border:2px solid #b7c8d8;white-space:nowrap;font-size:clamp(10px,3vw,13px);font-weight:750}.era-phase-button[data-phase-state=active]{border-color:#26734d;color:#26734d;background:white}.era-phase-button[data-phase-state=locked]{background:#26734d;border-color:#26734d;color:white;opacity:1}.era-phase-button:disabled:not([data-phase-state=locked]):not([data-phase-state=active]),.era-reset:disabled{opacity:.4}.era-phase-button[data-phase-state=active]:disabled{opacity:1}.era-reset{background:#e8eef5;color:#294762;font-size:10px;padding:4px;min-height:26px;margin:0;border-radius:6px}
+body.ewas-phone #tab-live-preflight .enroute-airport-scroll{border:0;overflow:visible;margin-top:5px}body.ewas-phone #tab-live-preflight .enroute-airport-header{display:none}body.ewas-phone #tab-live-preflight .enroute-airport-rows{gap:5px;padding:0}body.ewas-phone #tab-live-preflight .era-review-row{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr) 20px;border:3px solid transparent;border-radius:10px;min-height:44px;cursor:default}body.ewas-phone #tab-live-preflight .era-review-row[role=button]{cursor:pointer}body.ewas-phone #tab-live-preflight .era-review-row[data-dispatch="1"]{border-color:#65b7ed}body.ewas-phone #tab-live-preflight .era-review-row[data-dispatch="2"]{border-color:#174a83}body.ewas-phone #tab-live-preflight .era-review-row.era-delete-mark{border-color:#111}body.ewas-phone #tab-live-preflight .era-review-row .enroute-airport-bar{border-radius:7px}body.ewas-phone #tab-live-preflight .era-review-right,body.ewas-phone #tab-live-preflight .era-row-check{position:relative;z-index:1;min-width:0}body.ewas-phone #tab-live-preflight .era-review-row .mobile-briefing-tags{display:grid;gap:3px;padding:2px}.era-tag-line,.era-manual-tags{display:flex;flex-wrap:wrap;gap:2px;justify-content:flex-end}.era-tag-line .briefing-tag{font-size:10px;padding:3px 4px}.era-tag-line.toi .briefing-tag{background:#f2cc39}.era-tag-line.wx .briefing-tag{background:#ffe79a;color:#493900}.era-row-check{color:#176b3d;font-size:19px;font-weight:800;text-align:center}.era-review-fields{border:1px solid #cbd8e5;border-radius:8px;padding:8px;display:grid;gap:5px;margin:3px 0 4px;background:#fff}.era-review-fields label{display:grid;grid-template-columns:minmax(80px,1fr) minmax(0,2.2fr);align-items:center;gap:6px;margin:0;font-size:12px}.era-review-fields textarea{min-height:38px;padding:6px;font-size:16px;resize:vertical;line-height:1.3}.era-review-check{justify-self:end;background:#fff;color:#26734d;border:2px solid #26734d;font-size:20px;margin:0;min-width:46px;min-height:39px;padding:2px 8px}.era-review-check[aria-pressed=true]{background:#26734d;color:white}.era-prior-toi{background:#fff4c2;border-radius:6px;padding:6px;font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}.era-prior-toi div+div{margin-top:3px}body.ewas-phone #preflightCopyAirports{display:none!important}
+
+/* Mobile ERA free-text review */
+body.ewas-phone #tab-live-preflight .era-review-row{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr) 34px}.era-row-check{display:grid;gap:2px;align-content:center;justify-items:center}.era-inline-check{display:inline-flex;align-items:center;justify-content:center;min-width:29px;min-height:29px;padding:0;margin:0;border:1px solid #9dafba;border-radius:6px;background:#fff;color:#a5b3bc;font-size:20px;line-height:1;font-weight:800}.era-inline-check[aria-pressed=true]{color:#176b3d;border-color:#176b3d;background:#fff}.era-inline-check:disabled{opacity:.45}.era-row-check span.era-inline-check{border:0;background:transparent;min-height:16px;font-size:15px}.era-free-review .era-free-label{display:flex;flex-direction:column;align-items:stretch;gap:4px;font-weight:700}.era-free-review textarea{min-height:80px;width:100%}.era-free-review textarea[hidden]{display:none!important}.era-read-note{border-radius:6px;padding:7px;background:#fff4c2;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.era-read-note.wx{background:#fff8dd}.era-read-note strong{display:block;margin-bottom:3px}.era-dep-question{display:flex;align-items:center;gap:6px;font-size:13px}.era-dep-question strong{margin-right:auto}.era-dep-question button{margin:0;background:#fff;color:#223c51;border:1px solid #b7c8d8;border-radius:7px;min-width:54px;padding:6px 9px}.era-dep-question button[aria-pressed=true][data-answer=no]{background:#26734d;border-color:#26734d;color:white}.era-dep-question button[aria-pressed=true][data-answer=yes]{background:#ffe36b;border-color:#d6a83d;color:#493900}
 /* Kollegenversion: Editor unsichtbar */
 .rules-panel{display:none!important}
 #ewasModeNav,#editorSubnav,#tab-editor{display:none!important}</style>
@@ -1007,7 +1022,7 @@ body.ewas-phone #phoneAssPanel .fp-pad-total{display:grid;grid-template-columns:
  <button type="button" class="ewas-tab" data-ewas-editor-tab="revision">AAL Revision</button>
  <button type="button" class="ewas-tab" data-ewas-editor-tab="rules" aria-selected="false">Rulebook</button>
  <button type="button" class="ewas-tab" data-ewas-editor-tab="descriptions" aria-selected="false">Descriptions</button>
- <span class="ewas-nav-version" aria-label="Current version">Version 1.3</span>
+ <span class="ewas-nav-version" aria-label="Current version">Version 1.3.4</span>
 </nav>
 
 <nav class="ewas-tabs ewas-sub-tabs" id="liveSubnav" aria-label="Live sections" hidden="">
@@ -1017,7 +1032,7 @@ body.ewas-phone #phoneAssPanel .fp-pad-total{display:grid;grid-template-columns:
  <button type="button" class="ewas-tab" data-ewas-live-tab="arpt" aria-selected="false">ARPT</button>
  <button type="button" class="ewas-tab" data-ewas-live-tab="calc" aria-selected="false">CALC</button>
  <button type="button" id="newFlightButton" class="danger ewas-clear-data" title="Clear current flight data">Clear Data</button>
- <div class="ewas-live-version-stack"><span class="ewas-nav-version" aria-label="Current version">Version 1.3</span><span class="ewas-live-upload-dates" role="status" aria-label="AAL publication dates"><span id="live330LastUpload" class="aal-upload-date unknown">A330 AAL published –</span><span id="live350LastUpload" class="aal-upload-date unknown">A350 AAL published –</span><span id="liveSecuLastReview" class="aal-upload-date unknown">Last SECU review 10.11.2026</span></span></div>
+ <div class="ewas-live-version-stack"><span class="ewas-nav-version" aria-label="Current version">Version 1.3.4</span><span class="ewas-live-upload-dates" role="status" aria-label="AAL publication dates"><span id="live330LastUpload" class="aal-upload-date unknown">A330 AAL published –</span><span id="live350LastUpload" class="aal-upload-date unknown">A350 AAL published –</span><span id="liveSecuLastReview" class="aal-upload-date unknown">Last SECU review 10.11.2026</span></span></div>
 </nav>
 <div id="flightAutosaveToolbar" class="flight-autosave-toolbar" hidden="" role="group" aria-label="Local flight save">
  
@@ -1163,6 +1178,7 @@ body.ewas-phone #phoneAssPanel .fp-pad-total{display:grid;grid-template-columns:
  <section class="panel full preflight-review-panel" aria-label="Preflight airport review">
   <h2>Preflight <span id="preflightCount" class="muted" style="font-weight:400;font-size:.79rem"></span></h2>
   <div class="preflight-review-actions"><button type="button" class="danger small" id="preflightDelete" disabled="">Delete</button><button type="button" class="secondary small" id="preflightCopyAirports" disabled="">Export to Ipad</button><button type="button" class="secondary small" id="preflightRestore" disabled="" hidden="">Restore</button><button type="button" class="secondary small" id="preflightClearTags" disabled="" hidden="">Clear tags</button><span id="preflightSelectedCount" class="muted" aria-live="polite"></span></div>
+<div id="eraPhaseToolbar" hidden=""><div class="era-phase-cell"><button type="button" class="era-phase-button" id="eraPhase0">Lock ERAs</button><button type="button" class="era-reset" id="eraReset0">Reset</button></div><div class="era-phase-cell"><button type="button" class="era-phase-button" id="eraPhase1">DEL</button><button type="button" class="era-reset" id="eraReset1">Reset</button></div><div class="era-phase-cell"><button type="button" class="era-phase-button" id="eraPhase2">Lock TOI</button><button type="button" class="era-reset" id="eraReset2">Reset</button></div><div class="era-phase-cell"><button type="button" class="era-phase-button" id="eraPhase3">Lock WX</button><button type="button" class="era-reset" id="eraReset3">Reset</button></div></div>
   <p id="preflightReviewStatus" class="muted" role="status"></p>
   <div class="enroute-airport-scroll"><div class="enroute-airport-grid" role="table" aria-label="Preflight airports">
    <div class="enroute-airport-header" role="row"><span role="columnheader" aria-label="Select"></span><span role="columnheader">ICAO/IATA</span><span role="columnheader">Class</span><span role="columnheader">Airport</span><span role="columnheader">Country</span></div>
@@ -1170,7 +1186,7 @@ body.ewas-phone #phoneAssPanel .fp-pad-total{display:grid;grid-template-columns:
   </div></div>
  </section>
  </div>
- <div class="ewas-tab-panel" id="tab-live-toigen" hidden=""><section class="panel"><label class="mobile-inline"><input type="checkbox" id="toiMel"> MEL</label><label id="melField" hidden=""> MEL details<textarea id="toiMelText" rows="3"></textarea></label><label>Flysmart<input id="toiFlysmart" maxlength="5" style="max-width:8em"></label><label>MISC<textarea id="toiMisc" rows="4"></textarea></label></section></div><div class="ewas-tab-panel" id="tab-live-toieras" hidden=""><section class="panel full preflight-review-panel mobile-toi"><div id="toiActions" class="preflight-review-actions"></div><div class="enroute-airport-scroll"><div class="enroute-airport-grid"><div class="enroute-airport-header"><span>ICAO/IATA/Airport</span><span style="text-align:right">Tags</span></div><div id="toiRows" class="enroute-airport-rows"></div></div></div><label class="mobile-inline"><input type="checkbox" id="toiObstacle"> Obstacle <span id="obstacleDep"></span></label><label id="obstacleField" hidden="">Obstacle details<textarea id="toiObstacleText" rows="3"></textarea></label><label>TOI AREA<textarea id="toiArea" rows="3"></textarea></label></section></div><div class="ewas-tab-panel" id="tab-live-perf" hidden=""><section class="panel"><label>Intersection<input id="perfIntersection"></label><label>Gradient<input id="perfGradient"></label><label>NADP<select id="perfNadp"><option value="">—</option><option value="1">1</option><option value="2">2</option></select></label><label>Obstacle<output id="perfObstacle" style="white-space:pre-wrap;display:block">—</output></label></section></div><div class="ewas-tab-panel" id="tab-live-fuel" hidden=""><section class="panel"></section></div><div class="ewas-tab-panel" id="tab-live-turb" hidden=""><section class="panel"><div id="turbSecondary" class="turb-axis"></div></section></div><div class="ewas-tab-panel" id="tab-live-summary" hidden=""><section class="panel" id="mobileSummary"></section></div><div class="ewas-tab-panel" id="tab-live-ewas" hidden="">
+ <div class="ewas-tab-panel" id="tab-live-toigen" hidden=""><section class="panel" id="phoneCompanyPanel"><details class="brief-chapter" id="companyGeneralGroup"><summary>General &amp; Leg</summary><div class="brief-chapter-body"><input type="hidden" id="companyGeneral"><div class="company-choice"><button type="button" data-company-field="companyGeneral" data-company-value="none">NONE</button><button type="button" data-company-field="companyGeneral" data-company-value="marked">Check Marked</button></div></div></details><details class="brief-chapter" id="companyTypeGroup"><summary>AC Type &amp; Reg</summary><div class="brief-chapter-body"><label class="company-release">FS Release<input id="toiFlysmart" inputmode="numeric" maxlength="4" placeholder="ddmm" autocomplete="off"></label><input type="hidden" id="companyType"><div class="company-choice"><span>TOI</span><button type="button" data-company-field="companyType" data-company-value="none">NONE</button><button type="button" data-company-field="companyType" data-company-value="marked">Check Marked</button></div><input type="hidden" id="companyMelNone"><div class="company-choice company-mel-heading"><label for="toiMelText">MEL</label><button type="button" data-company-field="companyMelNone" data-company-value="yes">NONE</button></div><textarea id="toiMelText" class="company-mel-text" rows="5" aria-label="MEL"></textarea></div></details><div hidden=""><input type="checkbox" id="toiMel"><span id="melField"></span><textarea id="toiMisc"></textarea></div></section></div><div class="ewas-tab-panel" id="tab-live-toieras" hidden=""><section class="panel full preflight-review-panel mobile-toi"><div id="toiActions" class="preflight-review-actions"></div><div class="enroute-airport-scroll"><div class="enroute-airport-grid"><div class="enroute-airport-header"><span>ICAO/IATA/Airport</span><span style="text-align:right">Tags</span></div><div id="toiRows" class="enroute-airport-rows"></div></div></div><label class="mobile-inline"><input type="checkbox" id="toiObstacle"> Obstacle <span id="obstacleDep"></span></label><label id="obstacleField" hidden="">Obstacle details<textarea id="toiObstacleText" rows="3"></textarea></label><label>TOI AREA<textarea id="toiArea" rows="3"></textarea></label></section></div><div class="ewas-tab-panel" id="tab-live-perf" hidden=""><section class="panel"><label>Intersection<input id="perfIntersection"></label><label>Gradient<input id="perfGradient"></label><label>NADP<select id="perfNadp"><option value="">—</option><option value="1">1</option><option value="2">2</option></select></label><label>Obstacle<output id="perfObstacle" style="white-space:pre-wrap;display:block">—</output></label></section></div><div class="ewas-tab-panel" id="tab-live-fuel" hidden=""><section class="panel"></section></div><div class="ewas-tab-panel" id="tab-live-turb" hidden=""><section class="panel"><div id="turbSecondary" class="turb-axis"></div></section></div><div class="ewas-tab-panel" id="tab-live-summary" hidden=""><section class="panel" id="mobileSummary"></section></div><div class="ewas-tab-panel" id="tab-live-ewas" hidden="">
 <section class="panel full results-panel" aria-label="Route Results">
   <div class="result-group"><div class="result-heading"><h2>EWAS-Preflight</h2></div><div id="preflightResult" class="output">–</div></div>
   <div class="result-group"><div class="result-heading"><h2>EWAS-Inflight</h2></div><div id="result" class="output">–</div></div>
@@ -1336,7 +1352,7 @@ function activateEwasNavigation(){
  document.getElementById('tab-live').hidden=mode!=='live';
  document.getElementById('tab-live-phone-preview').hidden=mode!=='phone';
  for(const sub of ['config','data','lists','revision','rules','descriptions'])document.getElementById('tab-editor-'+sub).hidden=mode!=='editor'||ewasSubSelection.editor!==sub;
- for(const sub of ['ofp','flypad','briefing','preflight','toigen','toieras','perf','fuel','turb','summary','depdest','eras','arpt','rest','calc'])document.getElementById('tab-live-'+sub).hidden=mode!=='live'||(EWAS_PHONE?!['ofp','flypad','briefing','preflight','toigen','toieras','perf','fuel','turb','summary','rest'].includes(sub):!['ofp','depdest','eras','arpt','calc'].includes(sub)||ewasSubSelection.live!==sub);
+ for(const sub of ['ofp','flypad','briefing','preflight','toigen','toieras','perf','fuel','turb','summary','depdest','eras','arpt','rest','calc'])document.getElementById('tab-live-'+sub).hidden=mode!=='live'||(EWAS_PHONE?!['ofp','flypad','briefing','preflight','toigen','perf','fuel','turb','summary','rest'].includes(sub):!['ofp','depdest','eras','arpt','calc'].includes(sub)||ewasSubSelection.live!==sub);
  document.getElementById('ewasModeNav').hidden=!!window.EWAS_COLLEAGUE;
  document.getElementById('editorSubnav').hidden=mode!=='editor';
  document.getElementById('liveSubnav').hidden=mode!=='live'||EWAS_PHONE;
@@ -1350,17 +1366,17 @@ function setupPhoneLayout(){
  if(!EWAS_PHONE)return;
  document.body.classList.add('ewas-phone');
  const root=document.getElementById('tab-live'),init=document.getElementById('phoneInit'),ass=document.getElementById('phoneAssPanel');init.hidden=false;
- const ex=document.querySelector('.preflight-ex-field');ex.firstChild.textContent='Ex IATA ';const exInput=document.getElementById('preflightEx');exInput.placeholder='ICAO / IATA';exInput.setAttribute('aria-label','Previous destination ICAO or IATA');document.getElementById('flypadExSlot').prepend(ex);document.getElementById('flypadAssSlot').append(document.getElementById('preflightAssStatus'));document.getElementById('briefingTimeSlot').append(document.getElementById('preflightTimeOver'));document.getElementById('calcTtoHeading').hidden=true;const ft=document.getElementById('briefingFtField');ft.hidden=false;document.getElementById('calcTtot').parentElement.before(ft);for(const id of ['preflightRestore','preflightClearTags'])document.getElementById(id).hidden=false;
- const top=document.createElement('div');top.className='phone-top';const h=document.createElement('h1');h.textContent='EWAS Mobile · 1.3';top.append(h,document.getElementById('newFlightButton'));root.prepend(top);
+ const ex=document.querySelector('.preflight-ex-field');ex.firstChild.textContent='Ex IATA ';const exInput=document.getElementById('preflightEx');exInput.placeholder='ICAO / IATA';exInput.setAttribute('aria-label','Previous destination ICAO or IATA');document.getElementById('flypadExSlot').prepend(ex);document.getElementById('flypadAssSlot').append(document.getElementById('preflightAssStatus'));document.getElementById('briefingTimeSlot').append(document.getElementById('preflightTimeOver'));document.getElementById('calcTtoHeading').hidden=true;const ft=document.getElementById('briefingFtField');ft.hidden=false;document.getElementById('calcTtot').parentElement.before(ft);document.getElementById('preflightRestore').hidden=false;document.getElementById('eraPhaseToolbar').hidden=false;
+ const top=document.createElement('div');top.className='phone-top';const h=document.createElement('h1');h.textContent='EWAS Mobile · 1.3.4';top.append(h,document.getElementById('newFlightButton'));root.prepend(top);
  const acc=document.createElement('div');acc.className='phone-accordion';root.append(acc);
- document.querySelector('#tab-live-preflight h2').hidden=true;document.getElementById('toiActions').append(document.getElementById('preflightCopyAirports'));document.getElementById('preflightCopyAirports').textContent='Export to iPad';const header=document.querySelector('#tab-live-preflight .enroute-airport-header');header.innerHTML='<span>ICAO/IATA/Airport</span><span style="text-align:right">Tags</span>';document.getElementById("preflightDelete").hidden=true;
- for(const [id,label] of [['ofp','INIT'],['flypad','FLYPAD'],['briefing','BRIEFING PACKAGE'],['preflight','WX ERAs'],['toigen','TOI GEN'],['toieras','TOI ERAs'],['perf','PERF'],['fuel','Fuel'],['turb','TURBULENCE EWAS & FPO'],['summary','SUMMARY'],['rest','REST & FUNCTION TIME']]){const details=document.createElement('details');details.className='phone-section';details.id='phone-section-'+id;details.open=id==='ofp';const summary=document.createElement('summary');summary.textContent=label;summary.addEventListener('click',event=>{event.preventDefault();const open=!details.open;for(const other of acc.querySelectorAll('details.phone-section'))other.open=false;details.open=open;mobileSaveMenus();});details.append(summary,document.getElementById('tab-live-'+id));acc.append(details);}
+ document.querySelector('#tab-live-preflight h2').hidden=true;document.getElementById('preflightCopyAirports').hidden=true;const header=document.querySelector('#tab-live-preflight .enroute-airport-header');header.innerHTML='<span>ICAO/IATA/Airport</span><span style="text-align:right">Tags</span>';document.getElementById("preflightDelete").hidden=true;
+ for(const [id,label] of [['ofp','INIT'],['flypad','FLYPAD'],['briefing','BRIEFING PACKAGE'],['toigen','TOI COMPANY'],['preflight','TOI & WX ERAs'],['perf','PERF'],['fuel','Fuel'],['turb','TURBULENCE EWAS & FPO'],['summary','SUMMARY'],['rest','REST & FUNCTION TIME']]){const details=document.createElement('details');details.className='phone-section';details.id='phone-section-'+id;details.open=id==='ofp';const summary=document.createElement('summary');summary.textContent=label;summary.addEventListener('click',event=>{event.preventDefault();const open=!details.open;for(const other of acc.querySelectorAll('details.phone-section'))other.open=false;details.open=open;mobileSaveMenus();});details.append(summary,document.getElementById('tab-live-'+id));acc.append(details);}
 }
 function mobileSaveMenus(){try{localStorage.setItem('ewas-mobile-menu-state',JSON.stringify([...document.querySelectorAll('.phone-section[open],.fp-group[open],.brief-chapter[open]')].map(d=>d.id)));}catch(e){}}
-function mobileRestoreMenus(reset=false){let ids=['phone-section-ofp'];if(!reset)try{const saved=JSON.parse(localStorage.getItem('ewas-mobile-menu-state'));if(Array.isArray(saved))ids=saved;}catch(e){}for(const d of document.querySelectorAll('.phone-section,.fp-group,.brief-chapter'))d.open=ids.includes(d.id)&&d.getAttribute('aria-disabled')!=='true';if(reset)mobileSaveMenus();}
+function mobileRestoreMenus(reset=false){let ids=['phone-section-ofp'];if(!reset)try{const saved=JSON.parse(localStorage.getItem('ewas-mobile-menu-state'));if(Array.isArray(saved))ids=saved.map(id=>id==='phone-section-toieras'?'phone-section-preflight':id);}catch(e){}for(const d of document.querySelectorAll('.phone-section,.fp-group,.brief-chapter'))d.open=ids.includes(d.id)&&d.getAttribute('aria-disabled')!=='true';if(reset)mobileSaveMenus();}
 setupPhoneLayout();
 if(EWAS_PHONE){
- for(const panel of ['phoneAssPanel','phoneBriefingPanel']){
+ for(const panel of ['phoneAssPanel','phoneBriefingPanel','phoneCompanyPanel']){
   const chapters=[...document.getElementById(panel).querySelectorAll(':scope > details')];
   for(const chapter of chapters)chapter.querySelector('summary').addEventListener('click',event=>{
    event.preventDefault();if(chapter.getAttribute('aria-disabled')==='true')return;
@@ -1389,7 +1405,7 @@ document.querySelectorAll('[data-ewas-live-tab]').forEach(b=>b.addEventListener(
 activateEwasNavigation();
 
 const $=id=>document.getElementById(id);
-const STORAGE_KEY='EWAS_live_snapshot_ipad_1796319897800'; // Keep prior SECU-test edits across updates
+const STORAGE_KEY='EWAS_live_snapshot_ipad_1796336319414'; // Keep prior SECU-test edits across updates
 
 const SECU_REVIEW_STATES=['screened','retained_unverified','unresolved'];
 const EWAS_TAG_COLOR_SET=new Set(['orange','yellow','lightgreen','darkgreen']);
@@ -1563,6 +1579,104 @@ let mobileEraSelected=new Set(),mobileToiChecked=new Set(),mobileTurb=new Set(),
 let ewasFlightRestoreRunning=true,ewasFlightSaveTimer=null,ewasFlightSavedAt=0,ewasFlightStorageLocked=false;
 let phoneImported=null,transferFlightId=null,phonePreflightExportSignature=null,airportBriefingDraft=null;
 let preflightAirportCodes=[],preflightSourceKey=null;
+// Mobile ERA workflow: dispatch, deletion, TOI and WX.
+const ERA_PHASES=['eras','del','toi','wx'];
+function newEraWorkflow(){return {schema:3,notes:{},stages:['idle','idle','idle','idle'],marks:{},pending:[],toi:{},wx:{},toiDone:[],wxDone:[],obstacle:'',obstacleText:'',deicing:'',open:null};}
+let mobileEraWorkflow=newEraWorkflow();
+function restoreEraWorkflow(state){
+ const w=state.mobileEraWorkflow,valid=w&&Array.isArray(w.stages)&&w.stages.length===4&&w.stages.every(s=>['idle','active','locked'].includes(s));
+ if(valid&&w.schema===3)return {...newEraWorkflow(),...w};
+ if(valid&&w.schema===2){const n={...newEraWorkflow(),...w};for(const k of ['toi','wx']){n[k]={...n[k]};for(const [c,t] of Object.entries(n[k])){const clean=String(t||'').split('\n').filter(line=>!/^(WIND|TS|VIS|SN): Previously marked$/.test(line.trim())).join('\n').trim();if(clean)n[k][c]=clean;else delete n[k][c];}}return eraMergeNotes(n);}
+ const n=newEraWorkflow(),dep=state.phoneImported?.d;
+ if(valid){n.stages=[...w.stages];n.marks=w.marks||{};n.pending=w.pending||[];n.toiDone=w.toiDone||[];n.wxDone=w.wxDone||[];n.open=w.open||null;
+  for(const kind of ['toi','wx'])for(const [c,notes] of Object.entries(w[kind]||{})){if(!validCode(c))continue;if(typeof notes==='string'){n[kind][c]=notes;continue;}n[kind][c]=Object.entries(notes||{}).filter(([k,v])=>String(v||'').trim()&&!(kind==='toi'&&c===dep&&k==='OBS')).map(([k,v])=>k+': '+v).join('\n');if(kind==='toi'&&c===dep&&String(notes?.OBS||'').trim()){n.obstacle='yes';n.obstacleText=notes.OBS;}}
+ }else{
+  for(const [c,tags] of Object.entries(state.mobileToiTags||{}))if(validCode(c))n.toi[c]=Object.entries(tags||{}).filter(([k,v])=>String(v||'').trim()).map(([k,v])=>k+': '+v).join('\n');
+  for(const [c,comment] of Object.entries(state.mobileToiComments||{}))if(validCode(c)&&comment)n.toi[c]=[n.toi[c],comment].filter(Boolean).join('\n');
+  if(state.briefingChecks?.toiObstacle){n.obstacle='yes';n.obstacleText=state.fields?.toiObstacleText||'';}
+ }
+ // Old flights must explicitly answer the new departure questions.
+ if(dep){if(!n.obstacle||n.obstacle==='yes'&&!n.obstacleText.trim()){n.toiDone=n.toiDone.filter(c=>c!==dep);if(n.stages[2]==='locked'){n.stages[2]='idle';n.stages[3]='idle';n.open=null;}}if(!n.deicing){n.wxDone=n.wxDone.filter(c=>c!==dep);if(n.stages[3]==='locked')n.stages[3]='idle';}}
+ return eraMergeNotes(n);
+}
+function eraMergeNotes(w){for(const c of new Set([...Object.keys(w.toi),...Object.keys(w.wx)])){w.notes[c]=[...new Set([w.toi[c],w.wx[c]].filter(Boolean))].join("\n");}return w;}
+function eraActive(){return mobileEraWorkflow.stages.indexOf('active');}
+function eraNote(c,kind){return String(mobileEraWorkflow[kind]?.[c]||'').trim();}
+function eraDepartureReady(c,kind){const w=mobileEraWorkflow;if(c!==phoneImported?.d)return true;return kind==='toi'?(w.obstacle==='no'||w.obstacle==='yes'&&!!w.obstacleText.trim()):['yes','no'].includes(w.deicing);}
+function eraAllChecked(kind){const done=mobileEraWorkflow[kind+'Done'];return reviewedPreflightCodes().every(c=>done.includes(c)&&eraDepartureReady(c,kind));}
+function eraHasText(c,kind){return (!!eraNote(c,kind)&&!!String(mobileEraWorkflow.notes[c]||'').trim())||(kind==='toi'&&c===phoneImported?.d&&mobileEraWorkflow.obstacle==='yes'&&!!mobileEraWorkflow.obstacleText.trim());}
+function eraNoteLines(c,kind){const w=mobileEraWorkflow,lines=[];if(eraNote(c,kind)&&w.notes[c])lines.push(w.notes[c]);if(c===phoneImported?.d){if(kind==='toi'&&w.obstacle)lines.push('Obstacle: '+(w.obstacle==='yes'?'Yes'+(w.obstacleText.trim()?' — '+w.obstacleText.trim():''):'No'));if(kind==='wx'&&w.deicing)lines.push('De-Icing: '+(w.deicing==='yes'?'Yes':'No'));}return lines;}
+function eraExportComment(c){return [...eraNoteLines(c,'toi').map(t=>'TOI '+t),...eraNoteLines(c,'wx').map(t=>'WX '+t)].join('\n');}
+// The legacy QR mask has no general WX bit. Free text travels in the comment, not inferred weather flags.
+function eraExportMask(c){return eraHasText(c,'toi')?8:0;}
+function eraInvalidateFrom(i){for(let j=i;j<4;j++)mobileEraWorkflow.stages[j]='idle';mobileEraWorkflow.open=null;}
+function eraChanged(message=''){phonePreflightExportSignature=null;$('preflightReviewStatus').textContent=message;renderPreflightReview();ewasSaveFlight();}
+function eraPhaseClick(i){
+ if(!phoneImported)return;const w=mobileEraWorkflow,s=w.stages[i],active=eraActive();
+ if(s!=='active'){if(active!==-1||w.stages.slice(0,i).some(x=>x!=='locked'))return;w.stages[i]='active';w.open=null;eraChanged();return;}
+ if(i>=2&&!eraAllChecked(ERA_PHASES[i])){$('preflightReviewStatus').textContent='Complete the check for every airport before locking.';return;}
+ if(i===1){for(const c of w.pending)if(preflightAirportCodes.includes(c))preflightDeleted.add(c);w.pending=[];}
+ w.stages[i]='locked';w.open=null;eraChanged();
+}
+function eraReset(i){
+ const w=mobileEraWorkflow;if(!phoneImported||!confirm('Reset '+['Lock ERAs','DEL','Lock TOI','Lock WX'][i]+'? Later locks will be reopened; other review notes are kept.'))return;
+ if(i===0)w.marks={};
+ if(i===1){w.pending=[];preflightDeleted.clear();preflightMarked.clear();}
+ if(i===2){for(const c of Object.keys(w.toi))if(!w.wx[c])delete w.notes[c];w.toi={};w.toiDone=[];w.obstacle='';w.obstacleText='';}
+ if(i===3){for(const c of Object.keys(w.wx))if(!w.toi[c])delete w.notes[c];w.wx={};w.wxDone=[];w.deicing='';}
+ eraInvalidateFrom(i);eraChanged('Phase reset.');
+}
+function eraSyncControls(){
+ const w=mobileEraWorkflow,active=eraActive(),ready=!!phoneImported&&isAircraftConfirmed();
+ for(let i=0;i<4;i++){const b=$('eraPhase'+i),r=$('eraReset'+i);if(!b)continue;b.dataset.phaseState=w.stages[i];b.disabled=!ready||(w.stages[i]!=='active'&&(active!==-1||w.stages.slice(0,i).some(x=>x!=='locked')))||(w.stages[i]==='active'&&i>=2&&!eraAllChecked(ERA_PHASES[i]));b.setAttribute('aria-pressed',String(w.stages[i]!=='idle'));r.disabled=!ready||!(w.stages[i]!=='idle'||(i===0?Object.keys(w.marks).length:i===1?preflightDeleted.size||w.pending.length:i===2?Object.keys(w.toi).length||w.toiDone.length||w.obstacle:Object.keys(w.wx).length||w.wxDone.length||w.deicing));}
+ $('preflightRestore').disabled=!ready||(!preflightDeleted.size&&!w.pending.length);$('phone-section-preflight').classList.toggle('is-complete',ready&&w.stages.every(s=>s==='locked'));
+}
+function eraBadgeRow(row,c){
+ const w=mobileEraWorkflow,tags=row.querySelector('.mobile-briefing-tags');tags.replaceChildren();
+ for(const kind of ['toi','wx'])if(eraHasText(c,kind)){const line=document.createElement('div');line.className='era-tag-line '+kind;const t=document.createElement('span');t.className='briefing-tag';t.textContent=kind.toUpperCase();line.append(t);tags.append(line);}
+ for(const check of row.querySelectorAll('[data-review-check]')){const kind=check.dataset.reviewCheck,done=w[kind+'Done'].includes(c)&&eraDepartureReady(c,kind);check.textContent='✓';check.setAttribute('aria-pressed',String(done));if(check.tagName==='BUTTON')check.disabled=!eraDepartureReady(c,kind);}
+ row.dataset.dispatch=String(w.marks[c]||0);row.classList.toggle('era-delete-mark',w.pending.includes(c)&&eraActive()===1);
+}
+function eraRenderRows(target,codes){
+ const w=mobileEraWorkflow,phase=eraActive(),readonly=w.stages.every(s=>s==='locked'),kind=phase===2?'toi':phase===3?'wx':null,lookup=mergedEnrouteAirportMap(selectedAircraft);
+ if(!codes.length){const empty=document.createElement('div');empty.className='era-empty';empty.textContent=phoneImported?'No airports remaining.':'Import a flight under INIT.';target.append(empty);return;}
+ for(const c of codes){
+  const wrapper=document.createElement('div');wrapper.className='era-review-airport';wrapper.dataset.icao=c;
+  const row=makeEnrouteAirportRow(flightAirportRowData(c,lookup),false,false,true);row.dataset.indent='0';row.classList.add('era-review-row');
+  if(row.classList.contains('class-nn'))row.querySelector('.airport-code-label').textContent+=' · NN';const name=row.querySelector('.airport-name');name.className='mobile-airport-name';row.querySelector('.airport-cell.code').append(name);row.querySelector('.klass').remove();row.querySelector('.country').remove();
+  const marks=Array.from(row.querySelectorAll('.manual-approval-tag'));const tags=airportCell(null,'mobile-briefing-tags');const right=document.createElement('div');right.className='era-review-right';if(marks.length){const badges=document.createElement('div');badges.className='era-manual-tags';badges.append(...marks);right.append(badges);}right.append(tags);row.append(right);
+  const checks=document.createElement('div');checks.className='era-row-check';row.append(checks);
+  for(const k of kind?[kind]:phase===-1?['toi','wx'].filter(k=>w.stages[ERA_PHASES.indexOf(k)]==='locked'):[]){const check=document.createElement(kind?'button':'span');check.className='era-inline-check '+k;check.dataset.reviewCheck=k;check.setAttribute('aria-label',(kind?'Confirm ':'Completed ')+c+' '+k.toUpperCase());check.title=k.toUpperCase();if(kind){check.type='button';check.onclick=e=>{e.stopPropagation();if(!eraDepartureReady(c,k))return;if(w[k+'Done'].includes(c))w[k+'Done']=w[k+'Done'].filter(x=>x!==c);else {w[k+'Done'].push(c);w.open=codes[codes.indexOf(c)+1]||null;renderPreflightReview();ewasSaveFlight();return;}eraBadgeRow(row,c);ewasSaveFlight();};check.onkeydown=e=>e.stopPropagation();}checks.append(check);}
+  const interactive=phase>=0||readonly;row.tabIndex=interactive?0:-1;row.setAttribute('role',interactive?'button':'row');row.setAttribute('aria-label',c+(phase===0?' dispatch selection':phase===1?' deletion selection':' review'));if(kind||readonly)row.setAttribute('aria-expanded',String(w.open===c));
+  const action=()=>{if(phase===0){const next=((w.marks[c]||0)+1)%3;if(next)w.marks[c]=next;else delete w.marks[c];eraBadgeRow(row,c);ewasSaveFlight();}else if(phase===1){if(w.pending.includes(c))w.pending=w.pending.filter(x=>x!==c);else w.pending.push(c);eraBadgeRow(row,c);ewasSaveFlight();}else if(kind||readonly){w.open=w.open===c?null:c;renderPreflightReview();ewasSaveFlight();}};
+  if(interactive){row.addEventListener('click',action);row.addEventListener('keydown',e=>{if(e.target===row&&(e.key==='Enter'||e.key===' ')){e.preventDefault();action();}});}
+  wrapper.append(row);eraBadgeRow(row,c);
+  if((kind||readonly)&&w.open===c){const panel=document.createElement('div');panel.className='era-review-fields era-free-review';
+   const appendRead=k=>{const lines=eraNoteLines(c,k);if(!lines.length&&!readonly)return;const section=document.createElement('div');section.className='era-read-note '+k;const title=document.createElement('strong');title.textContent=k.toUpperCase();const text=document.createElement('div');text.textContent=lines.join('\n')||'—';section.append(title,text);panel.append(section);};
+   if(readonly){const text=document.createElement('div');text.className='era-read-note';text.style.whiteSpace='pre-wrap';text.textContent=w.notes[c]||'—';panel.append(text);if(c===phoneImported?.d){const dep=document.createElement('div');dep.textContent=[w.obstacle?'Obstacle: '+w.obstacle+(w.obstacle==='yes'?' — '+w.obstacleText:''):'',w.deicing?'De-Icing: '+w.deicing:''].filter(Boolean).join(' · ');panel.append(dep);}}
+   else{
+
+    const changed=()=>{w[kind+'Done']=w[kind+'Done'].filter(x=>x!==c);eraBadgeRow(row,c);phonePreflightExportSignature=null;ewasSaveFlight();};
+    const label=document.createElement('label');label.className='era-free-label';const title=document.createElement('span');title.textContent='TOI / WX';const field=document.createElement('textarea');field.rows=4;field.value=w.notes[c]||'';field.setAttribute('aria-label',c+' TOI / WX free text');field.oninput=()=>{w.notes[c]=field.value;if(field.value.trim())w[kind][c]=true;else{delete w.toi[c];delete w.wx[c];}changed();};label.append(title,field);panel.append(label);
+    if(c===phoneImported?.d){const key=kind==='toi'?'obstacle':'deicing',question=document.createElement('div');question.className='era-dep-question';const name=document.createElement('strong');name.textContent=kind==='toi'?'Obstacle?':'De-Icing?';question.append(name);const buttons=[];let obstacleField=null;
+     for(const val of ['no','yes']){const b=document.createElement('button');b.type='button';b.textContent=val==='no'?'No':'Yes';b.dataset.answer=val;buttons.push(b);question.append(b);b.onclick=()=>{if(w[key]===val)return;w[key]=val;if(key==='obstacle'&&val==='no')w.obstacleText='';sync();changed();};}
+     panel.append(question);
+     if(kind==='toi'){obstacleField=document.createElement('textarea');obstacleField.rows=3;obstacleField.value=w.obstacleText;obstacleField.setAttribute('aria-label',c+' Obstacle details');obstacleField.placeholder='Obstacle details';obstacleField.oninput=()=>{w.obstacleText=obstacleField.value;changed();};panel.append(obstacleField);}
+     function sync(){for(const b of buttons)b.setAttribute('aria-pressed',String(w[key]===b.dataset.answer));if(obstacleField){obstacleField.hidden=w.obstacle!=='yes';obstacleField.value=w.obstacleText;}}
+     sync();
+    }
+   }if(kind){const del=document.createElement('button');del.type='button';del.className='danger';del.textContent='Delete Airport';del.onclick=()=>{if(!confirm('Delete '+c+' from ERA list?'))return;preflightDeleted.add(c);w.open=codes[codes.indexOf(c)+1]||null;eraChanged();};panel.append(del);}wrapper.append(panel);
+  }target.append(wrapper);
+ }
+}
+function companyCompletion(){
+ const val=$('toiFlysmart').value,day=Number(val.slice(0,2)),month=Number(val.slice(2)),days=[31,29,31,30,31,30,31,31,30,31,30,31];
+ const general=!!$('companyGeneral').value,ac=/^\d{4}$/.test(val)&&month>=1&&month<=12&&day>=1&&day<=days[month-1]&&!!$('companyType').value&&($('companyMelNone').value==='yes'||!!$('toiMelText').value.trim());
+ for(const b of document.querySelectorAll('[data-company-field]'))b.setAttribute('aria-pressed',String($(b.dataset.companyField).value===b.dataset.companyValue));
+ $('companyGeneralGroup').classList.toggle('is-complete',general);$('companyTypeGroup').classList.toggle('is-complete',ac);$('phone-section-toigen').classList.toggle('is-complete',general&&ac);
+ const w=mobileEraWorkflow;$('perfObstacle').textContent=w.obstacle==='yes'?(w.obstacleText.trim()||'—'):w.obstacle==='no'?'No':'—';
+}
+
 let preflightDeleted=new Set(),preflightMarked=new Set();
 let flightAirportComments=Object.create(null),flightAirportWeather=Object.create(null);
 let eraSourceKey=null;
@@ -3397,7 +3511,7 @@ function ewasCrc(text){let c=0xffffffff;for(const b of new TextEncoder().encode(
 function ewasSnapshotId(){return ewasCrc(JSON.stringify(window.EWAS_COLLEAGUE?defaults():readEditor()));}
 
 const EWAS_WEATHER_TAGS=['Wind','TS','FOG','TOI','SNOW'];
-function ewasWeatherMask(code){return flightAirportWeather[code]||0;}
+function ewasWeatherMask(code){return EWAS_PHONE?eraExportMask(code):flightAirportWeather[code]||0;}
 function ewasSetWeather(code,mask){if(mask)flightAirportWeather[code]=mask;else delete flightAirportWeather[code];}
 function ewasUpdateBriefingRow(row){
  const code=row.dataset.icao,mask=ewasWeatherMask(code),flag=row.querySelector('.airport-comment-flag');if(flag)flag.hidden=!(row.dataset.briefingKind==='toi'?mobileToiComments[code]:flightAirportComments[code])?.trim();
@@ -3479,7 +3593,7 @@ function ewasFlypadUpdate(){
  const groups=[flight,fpValid,crewValid,pax,seat];['fpFlightGroup','fpFiguresGroup','fpCrewGroup','fpPaxGroup','fpSeatGroup'].forEach((id,i)=>$(id).classList.toggle('is-complete',groups[i]));
  $('phone-section-flypad').classList.toggle('is-complete',!!phoneImported&&groups.every(Boolean));
 }
-function mobileCombinedComment(c){return [flightAirportComments[c]?.trim(),...Object.entries(mobileToiTags[c]||{}).filter(x=>x[1]).map(([k,v])=>k+' '+v),mobileToiComments[c]?.trim(),c===phoneImported?.d&&$('toiObstacle').checked?'Obstacle: '+$('toiObstacleText').value.trim():''].filter(Boolean).join('\n');}
+function mobileCombinedComment(c){if(EWAS_PHONE)return eraExportComment(c);return [flightAirportComments[c]?.trim(),...Object.entries(mobileToiTags[c]||{}).filter(x=>x[1]).map(([k,v])=>k+' '+v),mobileToiComments[c]?.trim(),c===phoneImported?.d&&$('toiObstacle').checked?'Obstacle: '+$('toiObstacleText').value.trim():''].filter(Boolean).join('\n');}
 function ewasPreflightSignature(){const codes=reviewedPreflightCodes();return JSON.stringify([phoneImported?.id,codes,codes.map(c=>[ewasWeatherMask(c),mobileCombinedComment(c)]),[...preflightMarked].sort()]);}
 const EWAS_BRIEFING_CHECKS=['fpVIP','fpWCHC','fpDEPX','fpShort','fpReseat','fpNone','fpConnOK','fpReseatOK','briefingCb','briefingCat','briefingIce','briefingSwcChecked','briefingPbcs','briefingConfirmDate','briefingLtotCritical','briefingStaCritical','briefingRouteChecked','toiMel','toiObstacle'];
 function mobileColor(el,color){el.dataset.rating=color||'';}
@@ -3519,9 +3633,9 @@ function mobileBriefingValues(){
 function mobileRenderSummary(){const el=$('mobileSummary');if(!el)return;el.replaceChildren();const add=(k,v)=>{if(!v||v==='—')return;const r=document.createElement('div');r.textContent=k+' · '+v;el.append(r);};for(const [k,id] of [['ACFT','flypadRegistration'],['ASS','preflightAssStatus'],['OFP RLS','briefingRls'],['Δ FUEL','briefingDelta'],['SPEED','briefingSpeed'],['FT','briefingFt']])add(k,$(id).value??$(id).textContent);add('LTOT/TTO',$('briefingLtotCritical').checked?'critical':'not critical');if($('fpShort').checked)add('Short CNX','✓');add('STA',$('briefingStaCritical').checked?'critical':'not critical');add('SWC',[['CB','briefingCb'],['CAT','briefingCat'],['ICE','briefingIce']].filter(([,id])=>$(id).checked).map(([name])=>name).join(' / '));if($('flypadCrew1').value&&$('flypadCrew2').value)add('Crew',$('flypadCrew1').value+'+'+$('flypadCrew2').value);if($('fpPack').textContent==='consider PACK FLOW LO')add('PACK FLOW','consider PACK FLOW LO');const dur=parseHhmm($('briefingFt').value,true)||0,indices=[...mobileTurb].sort((a,b)=>a-b);let ranges=[];for(const i of indices){if(ranges.length&&ranges.at(-1)[1]===i*20)ranges.at(-1)[1]=Math.min(dur,(i+1)*20);else ranges.push([i*20,Math.min(dur,(i+1)*20)]);}add('Turbulence',ranges.map(r=>r.map(durationHhmm).join('-')).join(', '));if(mobileSevere.size)add('SEV TURB','✓');for(const x of document.querySelectorAll('.phone-section [data-rating="yellow"]')){const label=x.closest('label')?.firstChild?.textContent||x.id;add(label,x.value||x.textContent);}}
 function ewasMobileCompletion(){
  if(!EWAS_PHONE)return;
- const nat=phoneImported?.nat===true;const mel=$('toiMel').checked,obs=$('toiObstacle').checked,obsText=$('toiObstacleText').value.trim();$('melField').hidden=!mel;$('obstacleField').hidden=!obs;$('obstacleDep').textContent=phoneImported?.d||'';$('perfObstacle').textContent=obs&&obsText?obsText:'—';$('phone-section-toigen').classList.toggle('is-complete',!!phoneImported&&(!mel||!!$('toiMelText').value.trim())&&((mel&&!!$('toiMelText').value.trim())||!!$('toiFlysmart').value.trim()||!!$('toiMisc').value.trim()));$('phone-section-toieras').classList.toggle('is-complete',!!phoneImported&&(!obs||!!obsText)&&mobileRowsComplete("toi")&&phonePreflightExportSignature===ewasPreflightSignature());$('phone-section-perf').classList.toggle('is-complete',!!phoneImported&&['1','2'].includes($('perfNadp').value));
+ const nat=phoneImported?.nat===true;companyCompletion();eraSyncControls();$('phone-section-perf').classList.toggle('is-complete',!!phoneImported&&['1','2'].includes($('perfNadp').value));
  const values=mobileBriefingValues();ewasFlypadUpdate();$('phone-section-ofp').classList.toggle('is-complete',!!phoneImported&&isAircraftConfirmed());
- $('phone-section-preflight').classList.toggle('is-complete',!!phoneImported&&mobileRowsComplete("wx"));
+
  const ready=!!phoneImported&&isAircraftConfirmed();
  const general=ready&&['briefingZfw','briefingTow','briefingTcap','briefingBlock','briefingSpeed','briefingMinTemp','briefingInitial','briefingFinal','briefingFt'].every(id=>$(id).value)&&values.d!==null&&/^\d{3}\.\d$/.test($('briefingZfw').value)&&/^\d{3}\.\d$/.test($('briefingTow').value)&&parseHhmm($('briefingFt').value,true)!==null&&!!$('briefingRls').value&&$('calcTtot').textContent!=='—'&&(!nat||/^\d{3}$/.test($('briefingTmi').value));
  const natRoute=!!$('briefingNatText').value.trim()&&!!$('briefingNatTrack').value;
@@ -3534,7 +3648,7 @@ function ewasMobileCompletion(){
  mobileRenderSummary();
  $('phone-section-rest').classList.toggle('is-complete',!!phoneImported&&$('calcRestRows').children.length===3&&!$('calcRestError').textContent&&['calcFuncCmd','calcFuncRp','calcFuncFo'].some(id=>$(id).checked));
 }
-function ewasResetMobileExtras(){mobileToiComments={};mobileToiTags={};mobileEraSelected.clear();mobileToiChecked.clear();mobileTurb.clear();mobileSevere.clear();phonePreflightExportSignature=null;airportBriefingDraft=null;for(const id of EWAS_BRIEFING_CHECKS)if($(id))$(id).checked=false;if(EWAS_PHONE)ewasFlypadRegistrations();}
+function ewasResetMobileExtras(){mobileEraWorkflow=newEraWorkflow();mobileToiComments={};mobileToiTags={};mobileEraSelected.clear();mobileToiChecked.clear();mobileTurb.clear();mobileSevere.clear();phonePreflightExportSignature=null;airportBriefingDraft=null;for(const id of EWAS_BRIEFING_CHECKS)if($(id))$(id).checked=false;if(EWAS_PHONE)ewasFlypadRegistrations();}
 
 function ewasPhoneSummary(){if(!EWAS_PHONE)return;const p=phoneImported;$('phoneFlightSummary').textContent=p?p.d+' → '+p.t+' · '+typeLabel(p.a)+' · '+(p.p.length/4)+' imported preflight airports':'No flight imported';}
 function ewasAcceptPhoneQr(text){
@@ -3593,7 +3707,7 @@ function mobileDirectTags(row,code,kind){
 }
 function renderPreflightReview(){
  const target=$('preflightRows');if(!target)return;
- const codes=reviewedPreflightCodes();target.replaceChildren();if(EWAS_PHONE){const rows=$('toiRows'),label=$('toiObstacle').closest('label'),field=$('obstacleField');rows.after(label,field);label.hidden=true;field.hidden=!$('toiObstacle').checked;rows.replaceChildren();}
+ const codes=reviewedPreflightCodes();target.replaceChildren();if(EWAS_PHONE){$('preflightCount').textContent='· '+codes.length+' airports';$('copyPreflight').disabled=!codes.length;$('preflightCopyAirports').disabled=!phoneImported;eraRenderRows(target,codes);eraSyncControls();ewasMobileCompletion();return;}
  $('preflightCount').textContent='· '+codes.length+' airports';
  $('copyPreflight').disabled=!codes.length;$('preflightCopyAirports').disabled=EWAS_PHONE?!phoneImported:!codes.length;
  updatePreflightSelection();
@@ -3602,14 +3716,12 @@ function renderPreflightReview(){
  for(const code of codes){
   const row=makeEnrouteAirportRow(flightAirportRowData(code,lookup),false,false,true);
   row.dataset.indent='0';
-  if(EWAS_PHONE){if(row.classList.contains('class-nn'))row.querySelector('.airport-code-label').textContent+=' · NN';const name=row.querySelector('.airport-name');name.className='mobile-airport-name';row.querySelector('.airport-cell.code').append(name);row.querySelector('.klass').remove();row.querySelector('.country').remove();const tags=airportCell(null,'mobile-briefing-tags');for(const mark of row.querySelectorAll('.manual-approval-tag'))tags.append(mark);row.append(tags);}
-  if(EWAS_PHONE){row.dataset.briefingKind='wx';const toi=row.cloneNode(true);toi.dataset.briefingKind='toi';mobileDirectTags(row,code,'wx');mobileDirectTags(toi,code,'toi');makeAirportInfoRowInteractive(toi,code,selectedAircraft,'toi');$('toiRows').append(toi);makeAirportInfoRowInteractive(row,code,selectedAircraft,true);fragment.append(row);continue;}
   const cell=airportCell(null,'preflight-check-cell');const check=document.createElement('input');check.type='checkbox';check.checked=preflightMarked.has(code);check.setAttribute('aria-label','Mark '+code+' for deletion');cell.append(check);row.insertBefore(cell,row.querySelector('.airport-cell.code'));
   row.classList.toggle('preflight-marked',check.checked);
   check.addEventListener('change',()=>{if(check.checked)preflightMarked.add(code);else preflightMarked.delete(code);row.classList.toggle('preflight-marked',check.checked);updatePreflightSelection();ewasScheduleFlightSave();});
   makeAirportInfoRowInteractive(row,code,selectedAircraft,true);fragment.append(row);
  }
- target.append(fragment);if(EWAS_PHONE){const dep=[...$('toiRows').children].find(row=>row.dataset.icao===phoneImported?.d);const label=$('toiObstacle').closest('label'),field=$('obstacleField');if(dep){dep.after(label,field);label.hidden=true;field.hidden=!$('toiObstacle').checked;}else $('toiRows').after(label,field);ewasMobileCompletion();}
+ target.append(fragment);
 }
 async function copyFlightAirports(codes,status){
  if(!codes.length)return false;
@@ -3629,9 +3741,9 @@ $('preflightDelete').addEventListener('click',()=>{
  eraRoster=eraRoster.filter(item=>!preflightMarked.has(item.icao));preflightMarked.clear();
  renderPreflightReview();renderDepDest();renderERAs();$('preflightReviewStatus').textContent=count+' airport'+(count===1?'':'s')+' removed';ewasSaveFlight();
 });
-$('preflightRestore').addEventListener('click',()=>{if(!EWAS_PHONE||!phoneImported)return;if(!confirm('Restore the original QR airport list? Tags and comments will be kept.'))return;preflightDeleted.clear();preflightMarked.clear();phonePreflightExportSignature=null;renderPreflightReview();$('preflightReviewStatus').textContent='Original airport list restored';ewasSaveFlight();});
+$('preflightRestore').addEventListener('click',()=>{if(!EWAS_PHONE||!phoneImported)return;if(!confirm('Restore the original QR airport list? Review notes and dispatch markings will be kept.'))return;preflightDeleted.clear();preflightMarked.clear();mobileEraWorkflow.pending=[];eraInvalidateFrom(1);eraChanged('Original airport list restored');});
 $('preflightClearTags').addEventListener('click',()=>{if(!EWAS_PHONE||!phoneImported)return;if(!confirm('Clear all flight briefing tags and comments, including removed airports?'))return;for(const c of preflightAirportCodes){delete flightAirportComments[c];delete flightAirportWeather[c];}mobileToiComments={};mobileToiTags={};mobileEraSelected.clear();mobileToiChecked.clear();phonePreflightExportSignature=null;renderPreflightReview();$('preflightReviewStatus').textContent='All briefing tags and comments cleared';ewasSaveFlight();});
-$('preflightCopyAirports').addEventListener('click',()=>{if(!EWAS_PHONE)return copyFlightAirports(reviewedPreflightCodes(),$('preflightReviewStatus'));if($('toiObstacle').checked&&!$('toiObstacleText').value.trim()){alert('Enter obstacle details before export.');return;}$('mobileReturnCanvas').hidden=true;try{ewasCreateReturnQr();phonePreflightExportSignature=ewasPreflightSignature();ewasSaveFlight();}catch(e){$('mobileReturnMeta').textContent=e.message;}if(!$('mobileReturnDialog').open)$('mobileReturnDialog').showModal();});
+$('preflightCopyAirports').addEventListener('click',()=>{if(!EWAS_PHONE)return copyFlightAirports(reviewedPreflightCodes(),$('preflightReviewStatus'));});
 $('mobileReturnDone').addEventListener('click',()=>$('mobileReturnDialog').close());
 
 function parseRoute(){
@@ -3719,7 +3831,7 @@ function buildExportHtml(source,data,colleague,stamp,device='ipad',preview=false
   .replace(/const STORAGE_KEY='[^']*';/,"const STORAGE_KEY='"+(colleague?'EWAS_live_snapshot_'+device+'_':'EWAS_editor_workspace_v14_0')+(colleague?stamp:'')+"';");
  if(!patched.includes(updatedDefault))throw Error('The current rules could not be embedded.');
  if(colleague){
-  patched=patched.replace('<title>EWAS 1.3 · Editor &amp; Live</title>','<title>EWAS 1.3 · '+(device==='phone'?'LIVE-Mobile':'LIVE-Ipad')+'</title>');
+  patched=patched.replace('<title>EWAS 1.3.4 · Editor &amp; Live</title>','<title>EWAS 1.3.4 · '+(device==='phone'?'LIVE-Mobile':'LIVE-Ipad')+'</title>');
   patched=patched.replace('<script>', '<script>window.EWAS_COLLEAGUE=true;window.EWAS_PHONE='+String(device==='phone')+';window.EWAS_PREVIEW='+String(preview)+';');
   /* List 1 bleibt für die Berechnung intern erhalten. */
   patched=patched.replace(/\/\/ v9\.5: AAL importer[\s\S]*?(?=\/\/ EWAS 1.0.13 – ASS decision tree)/,'');
@@ -5576,7 +5688,7 @@ $('preflightEx').addEventListener('input',()=>{
 // EWAS 1.0.10 – device-local current-flight autosave. NOT included in permanent JSON/exported rulebook.
 // The key intentionally does not include the version or export timestamp, so GitHub updates keep the flight.
 const EWAS_FLIGHT_STORAGE_KEY=EWAS_PHONE?(window.EWAS_PREVIEW?'EWAS_phone_preview_flight_v1':'EWAS_phone_flight_v1'):'EWAS_current_flight_v1';
-const EWAS_FLIGHT_INPUTS=['preflightEx','calcTto','calcEte','calcCelsius','calcFahrenheit','calcRestTo','calcRestLdg','flypadRegistration','flypadParking','fpAvailF','fpAvailC','fpAvailE','fpAvailY','fpPadTotal','flypadCrew1','flypadCrew2','flypadDhCount','flypadBrfRoom','briefingRls','briefingZfw','briefingDelta','briefingMinTemp','briefingTow','briefingTcap','briefingBlock','briefingSpeed','briefingTmi','briefingInitial','briefingFinal','briefingNatText','briefingFuelScenario','briefingFt','briefingNatTrack','toiMelText','toiFlysmart','toiMisc','toiObstacleText','toiArea','perfIntersection','perfGradient','perfNadp'];
+const EWAS_FLIGHT_INPUTS=['preflightEx','calcTto','calcEte','calcCelsius','calcFahrenheit','calcRestTo','calcRestLdg','flypadRegistration','flypadParking','fpAvailF','fpAvailC','fpAvailE','fpAvailY','fpPadTotal','flypadCrew1','flypadCrew2','flypadDhCount','flypadBrfRoom','briefingRls','briefingZfw','briefingDelta','briefingMinTemp','briefingTow','briefingTcap','briefingBlock','briefingSpeed','briefingTmi','briefingInitial','briefingFinal','briefingNatText','briefingFuelScenario','briefingFt','briefingNatTrack','companyGeneral','companyType','companyMelNone','toiMelText','toiFlysmart','toiMisc','toiObstacleText','toiArea','perfIntersection','perfGradient','perfNadp'];
 
 
 function ewasFlightStatus(message,state=''){
@@ -5593,7 +5705,7 @@ function ewasCaptureFlight(){
  const route=getOFPRoute();
  return {schema:1,savedAt:Date.now(),phoneImported:EWAS_PHONE?phoneImported:null,transferFlightId,routeText:$('route').value,aircraft:selectedAircraft,
   aircraftConfirmed:!!(route&&isAircraftConfirmed()),
-  fields,mobileToiComments,mobileToiTags,mobileEraSelected:[...mobileEraSelected],mobileToiChecked:[...mobileToiChecked],mobileTurb:[...mobileTurb],mobileSevere:[...mobileSevere],briefingChecks:EWAS_PHONE?Object.fromEntries(EWAS_BRIEFING_CHECKS.map(id=>[id,$(id).checked])):{},phonePreflightExportSignature:EWAS_PHONE?phonePreflightExportSignature:null,airportComments:{...flightAirportComments},airportWeather:{...flightAirportWeather},preflightSource:preflightSourceKey,preflightMarked:[...preflightMarked],preflightDeleted:[...preflightDeleted],
+  fields,mobileEraWorkflow:EWAS_PHONE?mobileEraWorkflow:null,mobileToiComments,mobileToiTags,mobileEraSelected:[...mobileEraSelected],mobileToiChecked:[...mobileToiChecked],mobileTurb:[...mobileTurb],mobileSevere:[...mobileSevere],briefingChecks:EWAS_PHONE?Object.fromEntries(EWAS_BRIEFING_CHECKS.map(id=>[id,$(id).checked])):{},phonePreflightExportSignature:EWAS_PHONE?phonePreflightExportSignature:null,airportComments:{...flightAirportComments},airportWeather:{...flightAirportWeather},preflightSource:preflightSourceKey,preflightMarked:[...preflightMarked],preflightDeleted:[...preflightDeleted],
   functionRoles:{cmd:$('calcFuncCmd').checked,rp:$('calcFuncRp').checked,fo:$('calcFuncFo').checked},
   liveTab:ewasSubSelection.live,eraSource:eraSourceKey,eraRoster:route&&isAircraftConfirmed()?eraRoster.map(({icao,indent})=>({icao,indent})):[]};
 }
@@ -5634,7 +5746,7 @@ function ewasRestoreFlight(){
   for(const [code,mask] of Object.entries(state.airportWeather||{}))if(validCode(code)&&Number.isInteger(mask)&&mask>0&&mask<=31)flightAirportWeather[code]=mask;
   for(const [code,comment] of Object.entries(state.airportComments||{}))if(validCode(code)&&typeof comment==='string'&&comment.trim())flightAirportComments[code]=comment;
   if(EWAS_PHONE&&state.phoneImported){const json=JSON.stringify(state.phoneImported);const packet=ewasUnpackQr('EWAS1:'+ewasCrc(json)+':'+json);if(!packet||packet.v!==1||packet.db!==ewasSnapshotId())throw Error('Saved phone flight belongs to a different database.');phoneImported=packet;}
-  if(EWAS_PHONE){mobileToiComments=state.mobileToiComments||{};mobileToiTags=state.mobileToiTags||{};mobileEraSelected=new Set((state.mobileEraSelected||[]).filter(validCode));mobileToiChecked=new Set((state.mobileToiChecked||[]).filter(validCode));mobileTurb=new Set((state.mobileTurb||[]).filter(i=>Number.isInteger(i)&&i>=0&&i<300));mobileSevere=new Set((state.mobileSevere||[]).filter(i=>mobileTurb.has(i)));ewasFlypadRegistrations();for(const id of EWAS_BRIEFING_CHECKS)$(id).checked=state.briefingChecks?.[id]===true;phonePreflightExportSignature=typeof state.phonePreflightExportSignature==='string'?state.phonePreflightExportSignature:null;}
+  if(EWAS_PHONE){mobileEraWorkflow=restoreEraWorkflow(state);mobileToiComments=state.mobileToiComments||{};mobileToiTags=state.mobileToiTags||{};mobileEraSelected=new Set((state.mobileEraSelected||[]).filter(validCode));mobileToiChecked=new Set((state.mobileToiChecked||[]).filter(validCode));mobileTurb=new Set((state.mobileTurb||[]).filter(i=>Number.isInteger(i)&&i>=0&&i<300));mobileSevere=new Set((state.mobileSevere||[]).filter(i=>mobileTurb.has(i)));ewasFlypadRegistrations();for(const id of EWAS_BRIEFING_CHECKS)$(id).checked=state.briefingChecks?.[id]===true;phonePreflightExportSignature=typeof state.phonePreflightExportSignature==='string'?state.phonePreflightExportSignature:null;}
   // Restore the NAT option list before assigning the saved track value.
   if(EWAS_PHONE)mobileNatOptions(phoneImported?.nat===true);
   $('route').value=EWAS_PHONE?'':state.routeText;
@@ -5716,6 +5828,10 @@ for(const id of ['phoneQrCamera','phoneQrPhoto'])$(id).addEventListener('change'
 for(const id of ['ipadReturnCamera','ipadReturnPhoto'])$(id).addEventListener('change',e=>ewasReadPhonePhoto(e.target.files[0],true));
 // Delegated listeners also work for dynamically generated Route checkboxes.
 if(EWAS_PHONE){
+ for(let i=0;i<4;i++){$('eraPhase'+i).onclick=()=>eraPhaseClick(i);$('eraReset'+i).onclick=()=>eraReset(i);}
+ for(const b of document.querySelectorAll('[data-company-field]'))b.onclick=()=>{const el=$(b.dataset.companyField);el.value=el.value===b.dataset.companyValue?'':b.dataset.companyValue;if(el.id==='companyMelNone'&&el.value)$('toiMelText').value='';ewasSaveFlight();};
+ $('toiMelText').addEventListener('input',()=>{if($('toiMelText').value.trim())$('companyMelNone').value='';});
+ $('toiFlysmart').addEventListener('input',()=>{$('toiFlysmart').value=$('toiFlysmart').value.replace(/\D/g,'').slice(0,4);});
  for(const id of ['flypadBrfRoom','flypadDhCount','flypadCrew1','flypadCrew2'])$(id).addEventListener('input',()=>{$(id).value=$(id).value.replace(/[^0-9]/g,'').slice(0,2);});
  for(const id of ['fpAvailF','fpAvailC','fpAvailE','fpAvailY'])$(id).addEventListener('input',()=>{const el=$(id),v=el.value.replace(/−/g,'-'),sign=v.startsWith('-')?'-':'';el.value=sign+v.replace(/\D/g,'').slice(0,el.maxLength-1);});
  $('fpPadTotal').addEventListener('input',()=>{const el=$('fpPadTotal');el.value=el.value.replace(/\D/g,'').slice(0,el.maxLength);});
