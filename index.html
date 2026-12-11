@@ -1811,7 +1811,7 @@ function setupPhoneLayout(){
  document.body.classList.add('ewas-phone');document.getElementById('calcFuncFtField22').hidden=false;
  const root=document.getElementById('tab-live'),init=document.getElementById('phoneInit'),ass=document.getElementById('phoneAssPanel');init.hidden=false;
  const ex=document.querySelector('.preflight-ex-field');ex.firstChild.textContent='Ex IATA ';const exInput=document.getElementById('preflightEx');exInput.placeholder='ICAO / IATA';exInput.setAttribute('aria-label','Previous destination ICAO or IATA');document.getElementById('flypadExSlot').prepend(ex);document.getElementById('flypadAssSlot').append(document.getElementById('preflightAssStatus'));document.getElementById('briefingTimeSlot').append(document.getElementById('preflightTimeOver'));document.getElementById('calcTtoHeading').hidden=true;const ft=document.getElementById('briefingFtField');ft.hidden=false;document.getElementById('calcTtot').parentElement.before(ft);document.getElementById('preflightRestore').hidden=false;document.getElementById('eraPhaseToolbar').hidden=false;
- const top=document.createElement('div');top.className='phone-top';const h=document.createElement('h1');h.textContent='1.4';top.append(h);root.prepend(top);const clearRow=document.createElement('div');clearRow.className='phone-clear-row';clearRow.append(document.getElementById('newFlightButton'));init.append(clearRow);
+ const top=document.createElement('div');top.className='phone-top';const h=document.createElement('h1');h.textContent=(document.title.match(/^EWAS\s+(\d+(?:\.\d+)+)\b/)||[])[1]||'EWAS';top.append(h);root.prepend(top);const clearRow=document.createElement('div');clearRow.className='phone-clear-row';clearRow.append(document.getElementById('newFlightButton'));init.append(clearRow);
  const acc=document.createElement('div');acc.className='phone-accordion';root.append(acc);
  document.querySelector('#tab-live-preflight h2').hidden=true;document.getElementById('preflightCopyAirports').hidden=true;const header=document.querySelector('#tab-live-preflight .enroute-airport-header');header.innerHTML='<span>ICAO/IATA/Airport</span><span style="text-align:right">Tags</span>';document.getElementById("preflightDelete").hidden=true;
  for(const [id,label] of [['ofp','INIT'],['flypad','FLYPAD'],['briefing','BRIEFING PACKAGE'],['weather','WEATHER & NOTAM'],['fuelperf','Fuel & Performance'],['summary','SUMMARY'],['rest','REST & FUNCTION TIME']]){const details=document.createElement('details');details.className='phone-section';details.id='phone-section-'+id;details.open=id==='ofp';const summary=document.createElement('summary');summary.textContent=label;summary.addEventListener('click',event=>{event.preventDefault();const open=!details.open;for(const other of acc.querySelectorAll('details.phone-section'))other.open=false;details.open=open;mobileSaveMenus();});details.append(summary);
@@ -1856,7 +1856,7 @@ document.querySelectorAll('[data-ewas-live-tab]').forEach(b=>b.addEventListener(
 activateEwasNavigation();
 
 const $=id=>document.getElementById(id);
-const STORAGE_KEY='EWAS_live_snapshot_ipad_1796989997011'; // Keep prior SECU-test edits across updates
+const STORAGE_KEY='EWAS_live_snapshot_ipad_1796990574408'; // Keep prior SECU-test edits across updates
 
 const SECU_REVIEW_STATES=['screened','retained_unverified','unresolved'];
 const EWAS_TAG_COLOR_SET=new Set(['orange','yellow','lightgreen','darkgreen']);
